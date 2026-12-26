@@ -9,7 +9,7 @@ SSH_PORT="${SSH_PORT:-22}"
 # Space-separated IPv4 resolvers. DHCP DNS is ignored once this is applied.
 DNS_SERVERS="${DNS_SERVERS:-1.1.1.1 1.0.0.1}"
 # 0 skips. K/M/G are 1024-based (2G, 512M, 2GB). Rounded up to 1 MiB.
-SWAP_SIZE="${SWAP_SIZE:-2G}"
+SWAP_SIZE="${SWAP_SIZE:-4G}"
 APT_OPTS=(-o DPkg::Lock::Timeout=300 -o Dpkg::Use-Pty=0)
 
 log() { printf '[setup] %s\n' "$*" >&2; }

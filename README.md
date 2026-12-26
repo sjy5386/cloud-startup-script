@@ -5,7 +5,7 @@ Automates the initial setup of a fresh Ubuntu LTS cloud instance:
 - Create a sudo user and migrate SSH keys from `/root/.ssh/authorized_keys`
 - Disable root SSH login and password authentication (public-key only)
 - Pin DNS to `1.1.1.1` and `1.0.0.1` (DHCP-provided resolvers are ignored)
-- Add a 2G swap file (`vm.swappiness=10`) before package installs
+- Add a 4G swap file (`vm.swappiness=10`) before package installs
 - Install Docker Engine and the Docker Compose plugin
 - Enable `unattended-upgrades` for automatic security patches
 
@@ -33,7 +33,7 @@ ssh ubuntu@<host>
 | `USERNAME`    | `ubuntu`          | Name of the sudo user to create                         |
 | `SSH_PORT`    | `22`              | sshd listen port (sync with your network firewall too)  |
 | `DNS_SERVERS` | `1.1.1.1 1.0.0.1` | Space-separated IPv4 resolvers. DHCP DNS is not used.  |
-| `SWAP_SIZE`   | `2G`              | Swap file size (`512M`, `2G`, `2GB`, or `0` to skip). Created at `/swapfile` before package installs. |
+| `SWAP_SIZE`   | `4G`              | Swap file size (`512M`, `2G`, `2GB`, or `0` to skip). Created at `/swapfile` before package installs. |
 
 ## Supported Ubuntu versions
 
